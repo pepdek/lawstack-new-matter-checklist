@@ -1,0 +1,39 @@
+:root {
+  --ls-accent:         #369EA1;
+  --ls-accent-dark:    #2B7E81;
+  --ls-accent-subtle:  #E8F6F6;
+  --ls-canvas:         #FFFFFF;
+  --ls-surface:        #F7F7F6;
+  --ls-border:         #E8E8E6;
+  --ls-text-primary:   #0A0A09;
+  --ls-text-secondary: #6B6B69;
+  --ls-text-tertiary:  #A8A8A5;
+  --ls-font-display:   'Inter', sans-serif;
+  --ls-font-body:      'Inter', sans-serif;
+  --ls-font-mono:      'Geist Mono', monospace;
+  --ls-radius-sm:      4px;
+  --ls-radius-md:      6px;
+  --ls-radius-lg:      10px;
+  --ls-transition-hover: 120ms ease-out;
+  --ls-transition-enter: 200ms ease-out;
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  background: var(--ls-canvas);
+  color: var(--ls-text-primary);
+  font-family: 'Inter', sans-serif;
+}
