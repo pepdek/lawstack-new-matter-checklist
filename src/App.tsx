@@ -4,6 +4,7 @@ import Connect from './pages/Connect'
 import Subscribe from './pages/Subscribe'
 import Confirmed from './pages/Confirmed'
 import Unsubscribe from './pages/Unsubscribe'
+import ChecklistPage from './pages/ChecklistPage'
 
 export default function App() {
   return (
@@ -14,6 +15,7 @@ export default function App() {
         <Route path="/subscribe" element={<Subscribe />} />
         <Route path="/confirmed" element={<Confirmed />} />
         <Route path="/unsubscribe" element={<Unsubscribe />} />
+        <Route path="/checklist/:token" element={<ChecklistPage />} />
       </Routes>
     </BrowserRouter>
   )
